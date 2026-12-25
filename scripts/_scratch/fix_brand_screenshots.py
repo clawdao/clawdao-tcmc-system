@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 docs/guide/screenshots 桌面截图标题栏中的「ClawDao 龙虾岛」替换为「亿检智能体」。
+"""把 docs/guide/screenshots 桌面截图标题栏中的旧品牌称谓替换为「亿检智能体」。
 仅重绘标题栏文字区域，其余像素不动。用法: python3 scripts/_scratch/fix_brand_screenshots.py
 """
 import glob
