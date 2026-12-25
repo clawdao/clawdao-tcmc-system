@@ -1,6 +1,7 @@
 {
   "name": "clawdao-tcmc-system",
-  "version": "1.0.1",
+  "version": "1.0.2",
+  "license": "Apache-2.0",
   "private": true,
   "description": "中医医案管理系统 — 医案电子化与统计分析平台（Koa + React + Ant Design + Tailwind + SQLite + CLI）",
   "workspaces": [

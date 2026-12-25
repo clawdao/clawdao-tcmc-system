@@ -29,3 +29,6 @@ Thumbs.db
 .clawdao/.running.pids
 .clawdao/*.pid
 .clawdao/*.pids
+
+# ── 本轮运行中间产物 ──
+.work/
